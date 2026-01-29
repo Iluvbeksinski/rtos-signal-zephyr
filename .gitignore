@@ -1,0 +1,14 @@
+# Zephyr/CMake build output
+build/
+**/build/
+
+# Python venv (if you ever put one here)
+.venv/
+
+# Editors
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
